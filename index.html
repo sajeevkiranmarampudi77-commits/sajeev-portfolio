@@ -1,0 +1,856 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sajeev Kiran | Cybersecurity Undergraduate Portfolio</title>
+  <meta
+    name="description"
+    content="Portfolio of Marampudi Sajeev Kiran — Cybersecurity Undergraduate with hands-on exposure to Wireshark, Linux, Kali Linux, network traffic inspection, and AWS with AI."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <!-- Top Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand" aria-label="Sajeev Kiran Home">
+        <span class="hex-badge" aria-hidden="true">
+          <svg viewBox="0 0 44 48" width="38" height="42" fill="none">
+            <path
+              d="M22 2.5L40 12.8V35.2L22 45.5L4 35.2V12.8L22 2.5Z"
+              stroke="currentColor"
+              stroke-width="2.5"
+              stroke-linejoin="round"
+            />
+          </svg>
+          <span class="hex-text">SK</span>
+        </span>
+        <span class="brand-signature">Sajeev Kiran</span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Primary Navigation">
+        <a href="#home" class="nav-link active" data-section="home">Home</a>
+        <a href="#skills" class="nav-link" data-section="skills">What I Do</a>
+        <a href="#experience" class="nav-link" data-section="experience">Experience</a>
+        <a href="#education" class="nav-link" data-section="education">Education</a>
+        <a href="#contact" class="nav-link" data-section="contact">Contact Me</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="theme-toggle"
+          id="theme-toggle"
+          aria-label="Toggle color theme"
+          title="Switch between Ice Blue and Cyber Navy mode"
+        >
+          <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+          aria-label="Open navigation menu"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <nav class="mobile-menu" id="mobile-menu" aria-label="Mobile Navigation" hidden>
+      <a href="#home" class="mobile-link active" data-section="home">Home</a>
+      <a href="#skills" class="mobile-link" data-section="skills">What I Do</a>
+      <a href="#experience" class="mobile-link" data-section="experience">Experience</a>
+      <a href="#education" class="mobile-link" data-section="education">Education</a>
+      <a href="#contact" class="mobile-link" data-section="contact">Contact Me</a>
+      <button type="button" class="btn btn-primary mobile-resume-btn" data-open-resume>
+        See My Resume
+      </button>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Open to Cybersecurity Internships &amp; Entry-Level Roles</span>
+          </div>
+          <h1 class="hero-title">Marampudi Sajeev Kiran</h1>
+          <p class="hero-subtitle">( Cybersecurity Undergraduate )</p>
+          <p class="hero-description">
+            Cyber Security undergraduate with internship exposure in cybersecurity and AWS with AI.
+            Foundational knowledge of network security, vulnerability assessment, web application security,
+            and security operations — with hands-on exposure to Wireshark, Linux, and Kali Linux for
+            packet capture and network traffic inspection.
+          </p>
+
+          <div class="social-row" aria-label="Quick contact links">
+            <a
+              href="https://www.linkedin.com/in/sajeev-kiran-635510369"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-circle social-linkedin"
+              aria-label="LinkedIn Profile"
+              title="LinkedIn"
+            >
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
+                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+              </svg>
+            </a>
+            <a
+              href="mailto:sajeevkiranmarampudi77@gmail.com"
+              class="social-circle social-gmail"
+              aria-label="Send Email"
+              title="sajeevkiranmarampudi77@gmail.com"
+            >
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
+                <path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z" />
+              </svg>
+            </a>
+            <a
+              href="tel:+919573103189"
+              class="social-circle social-phone"
+              aria-label="Call +91 95731 03189"
+              title="+91 95731 03189"
+            >
+              <svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor" aria-hidden="true">
+                <path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.61 21 3 13.39 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.57 3.58a1 1 0 0 1-.25 1.01l-2.2 2.2z" />
+              </svg>
+            </a>
+          </div>
+
+          <div class="hero-cta-group">
+            <a
+              href="https://www.linkedin.com/in/sajeev-kiran-635510369"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-primary"
+            >
+              <span>Connect on LinkedIn</span>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 17 17 7M7 7h10v10" />
+              </svg>
+            </a>
+            <button type="button" class="btn btn-primary" data-open-resume>
+              <span>See My Resume</span>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                <polyline points="14 2 14 8 20 8" />
+                <line x1="16" y1="13" x2="8" y2="13" />
+                <line x1="16" y1="17" x2="8" y2="17" />
+              </svg>
+            </button>
+          </div>
+
+          <div class="hero-meta-strip">
+            <div class="meta-chip">
+              <strong>B.Tech</strong>
+              <span>Cyber Security</span>
+            </div>
+            <div class="meta-chip">
+              <strong>2 Internships</strong>
+              <span>Cyber Security &amp; AWS AI</span>
+            </div>
+            <div class="meta-chip">
+              <strong>4 Certs</strong>
+              <span>Palo Alto, Synthoquest, App Genesis</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Custom Hero Illustration matching Reference Aesthetic -->
+        <div class="hero-illustration reveal" aria-hidden="true">
+          <svg viewBox="0 0 560 440" class="illustration-svg" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <!-- Soft Sky Halo -->
+            <circle cx="315" cy="215" r="175" fill="var(--illus-halo)" />
+            <circle cx="150" cy="115" r="56" fill="var(--illus-halo-2)" />
+
+            <!-- Desk -->
+            <rect x="135" y="255" width="380" height="16" rx="4" fill="var(--illus-desk-top)" />
+            <rect x="155" y="271" width="76" height="135" rx="4" fill="var(--illus-desk-body)" />
+            <rect x="422" y="271" width="76" height="135" rx="4" fill="var(--illus-desk-body)" />
+            <!-- Drawer handles -->
+            <path d="M180 296H206L201 302H185L180 296Z" fill="var(--navy)" />
+            <path d="M180 326H206L201 332H185L180 326Z" fill="var(--navy)" />
+            <path d="M180 356H206L201 362H185L180 356Z" fill="var(--navy)" />
+            <path d="M180 386H206L201 392H185L180 386Z" fill="var(--navy)" />
+            <path d="M447 296H473L468 302H452L447 296Z" fill="var(--navy)" />
+            <path d="M447 326H473L468 332H452L447 326Z" fill="var(--navy)" />
+            <path d="M447 356H473L468 362H452L447 356Z" fill="var(--navy)" />
+            <path d="M447 386H473L468 392H452L447 386Z" fill="var(--navy)" />
+
+            <!-- Desktop Monitor -->
+            <rect x="315" y="102" width="174" height="118" rx="10" fill="var(--navy)" />
+            <rect x="323" y="110" width="158" height="94" rx="5" fill="var(--surface)" />
+            <path d="M390 220H414L422 248H382L390 220Z" fill="var(--navy)" />
+            <rect x="366" y="246" width="72" height="9" rx="4.5" fill="var(--navy)" />
+            <circle cx="402" cy="212" r="3" fill="var(--surface)" />
+
+            <!-- Packet Traffic Bars on Monitor -->
+            <rect x="342" y="128" width="44" height="7" rx="3.5" fill="var(--accent-blue)" />
+            <rect x="392" y="128" width="66" height="7" rx="3.5" fill="var(--sky-deep)" />
+            <rect x="342" y="143" width="84" height="7" rx="3.5" fill="var(--sky-deep)" />
+            <rect x="432" y="143" width="26" height="7" rx="3.5" fill="var(--accent-blue)" />
+            <rect x="342" y="158" width="54" height="7" rx="3.5" fill="var(--navy)" opacity="0.85" />
+            <rect x="402" y="158" width="56" height="7" rx="3.5" fill="var(--accent-blue)" />
+            <rect x="342" y="173" width="116" height="7" rx="3.5" fill="var(--sky-deep)" />
+            <rect x="342" y="188" width="38" height="7" rx="3.5" fill="var(--accent-blue)" />
+            <rect x="386" y="188" width="50" height="7" rx="3.5" fill="var(--navy)" opacity="0.8" />
+
+            <!-- Floating Security Shield Badge -->
+            <g class="float-slow">
+              <rect x="448" y="42" width="74" height="74" rx="16" fill="var(--surface)" stroke="var(--sky)" stroke-width="2" />
+              <path d="M485 57L503 65V79C503 91 495 100 485 104C475 100 467 91 467 79V65L485 57Z" fill="var(--sky)" stroke="var(--navy)" stroke-width="2.5" stroke-linejoin="round" />
+              <path d="M478 80L483 85L493 74" stroke="var(--navy)" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+            </g>
+
+            <!-- Keyboard & Mouse -->
+            <rect x="290" y="248" width="84" height="7" rx="3" fill="var(--navy)" />
+            <ellipse cx="434" cy="250" rx="12" ry="5" fill="var(--navy)" />
+
+            <!-- Character Seated on Desk -->
+            <!-- Back Leg -->
+            <path d="M188 265L168 386H186L212 276Z" fill="var(--navy)" />
+            <ellipse cx="174" cy="392" rx="16" ry="9" fill="var(--navy)" />
+            <!-- Front Leg resting -->
+            <path d="M214 252L272 246L284 316H262L252 269L208 278Z" fill="var(--navy)" />
+            <ellipse cx="277" cy="322" rx="16" ry="9" fill="var(--navy)" />
+            <!-- Torso & Jacket -->
+            <path d="M174 148C174 134 185 124 199 124H232C246 124 257 134 257 148L265 232C265 245 254 256 241 256H186C174 256 165 246 166 234L174 148Z" fill="var(--navy)" />
+            <!-- Inner Shirt -->
+            <path d="M198 128H229L225 224C217 229 208 229 200 224L198 128Z" fill="var(--accent-blue)" />
+            <!-- Arms -->
+            <path d="M174 150L158 212L188 242L198 232L178 206L190 156Z" fill="var(--navy)" />
+            <path d="M254 150L264 205L232 236L222 226L244 200L238 156Z" fill="var(--navy)" />
+            <circle cx="194" cy="238" r="8" fill="#F6B2A8" />
+            <circle cx="226" cy="232" r="8" fill="#F6B2A8" />
+            <!-- Head & Hair -->
+            <rect x="205" y="106" width="18" height="24" rx="8" fill="#F6B2A8" />
+            <circle cx="215" cy="90" r="24" fill="#F6B2A8" />
+            <path d="M189 86C188 67 204 54 223 58C238 61 246 74 240 90C236 82 228 77 215 77C203 77 195 82 189 86Z" fill="var(--navy)" />
+            <!-- Subtle Floating Packet Tag -->
+            <g class="float-delayed">
+              <rect x="74" y="176" width="92" height="36" rx="10" fill="var(--surface)" stroke="var(--sky)" stroke-width="2" />
+              <circle cx="92" cy="194" r="5" fill="#22C55E" />
+              <rect x="104" y="189" width="46" height="4" rx="2" fill="var(--navy)" />
+              <rect x="104" y="197" width="32" height="3.5" rx="1.75" fill="var(--slate)" />
+            </g>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- What I Do? Skills Section -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 class="section-title">What I Do?</h2>
+          <p class="section-subtitle">
+            Building a practical foundation across network defense, packet inspection, cloud services, and web programming.
+          </p>
+        </div>
+
+        <!-- Skill Block 1: Cybersecurity -->
+        <article class="skill-row reveal">
+          <div class="skill-visual" aria-hidden="true">
+            <svg viewBox="0 0 420 320" class="illustration-svg" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="210" cy="160" r="130" fill="var(--illus-halo)" />
+              <!-- Dashboard Card -->
+              <rect x="70" y="54" width="278" height="196" rx="14" fill="var(--surface)" stroke="var(--sky)" stroke-width="2" />
+              <rect x="70" y="54" width="278" height="34" rx="14" fill="var(--sky)" />
+              <circle cx="92" cy="71" r="5" fill="var(--navy)" />
+              <circle cx="108" cy="71" r="5" fill="var(--accent-blue)" />
+              <circle cx="124" cy="71" r="5" fill="var(--surface)" />
+              <!-- Network Bar Chart -->
+              <rect x="96" y="168" width="20" height="58" rx="4" fill="var(--sky-deep)" />
+              <rect x="128" y="138" width="20" height="88" rx="4" fill="var(--accent-blue)" />
+              <rect x="160" y="152" width="20" height="74" rx="4" fill="var(--navy)" />
+              <rect x="192" y="114" width="20" height="112" rx="4" fill="var(--accent-blue)" />
+              <!-- Donut Security Meter -->
+              <circle cx="282" cy="158" r="40" stroke="var(--sky)" stroke-width="14" />
+              <path d="M282 118A40 40 0 1 1 247 178" stroke="var(--navy)" stroke-width="14" stroke-linecap="round" />
+              <path d="M273 158L279 164L293 150" stroke="var(--accent-blue)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+              <!-- Packet Pulse Line -->
+              <path d="M96 116H132L144 98L158 130L170 116H212" stroke="var(--navy)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </div>
+
+          <div class="skill-details">
+            <h3>Cybersecurity &amp; Network Inspection</h3>
+            <div class="tech-badge-row" aria-label="Cybersecurity technologies">
+              <span class="tech-pill">
+                <span class="tech-dot dot-blue"></span>Wireshark
+              </span>
+              <span class="tech-pill">
+                <span class="tech-dot dot-navy"></span>Kali Linux
+              </span>
+              <span class="tech-pill">
+                <span class="tech-dot dot-amber"></span>Linux
+              </span>
+              <span class="tech-pill">
+                <span class="tech-dot dot-teal"></span>HTTP / IP Filters
+              </span>
+              <span class="tech-pill">
+                <span class="tech-dot dot-coral"></span>Palo Alto Fundamentals
+              </span>
+            </div>
+            <ul class="bolt-list">
+              <li>Foundational knowledge of security concepts, threat awareness, and network security fundamentals.</li>
+              <li>Packet capture, HTTP communication analysis, and source/destination IP traffic inspection with Wireshark.</li>
+              <li>Exposure to vulnerability assessment, web application security, and security monitoring &amp; remediation workflows.</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Skill Block 2: Cloud & AWS with AI -->
+        <article class="skill-row skill-row-reverse reveal">
+          <div class="skill-visual" aria-hidden="true">
+            <svg viewBox="0 0 420 320" class="illustration-svg" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="210" cy="160" r="130" fill="var(--illus-halo-2)" />
+              <!-- Cloud Shape -->
+              <path d="M126 196H300C325 196 344 177 344 154C344 132 327 114 305 112C297 82 270 60 237 60C199 60 168 88 164 125C136 127 114 149 114 176C114 187 119 196 126 196Z" fill="var(--surface)" stroke="var(--sky-deep)" stroke-width="3" />
+              <!-- Service Nodes -->
+              <rect x="82" y="218" width="76" height="44" rx="10" fill="var(--navy)" />
+              <text x="120" y="245" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="700" font-family="Plus Jakarta Sans, sans-serif">EC2</text>
+
+              <rect x="172" y="218" width="76" height="44" rx="10" fill="var(--accent-blue)" />
+              <text x="210" y="245" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="700" font-family="Plus Jakarta Sans, sans-serif">S3</text>
+
+              <rect x="262" y="218" width="76" height="44" rx="10" fill="var(--navy)" />
+              <text x="300" y="245" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="700" font-family="Plus Jakarta Sans, sans-serif">Lambda</text>
+
+              <!-- Connectors -->
+              <path d="M120 218V196M210 218V196M300 218V196" stroke="var(--navy)" stroke-width="2.5" stroke-dasharray="4 4" />
+              <!-- AI Spark Inside Cloud -->
+              <path d="M234 94L241 114L261 121L241 128L234 148L227 128L207 121L227 114L234 94Z" fill="var(--accent-blue)" />
+              <circle cx="190" cy="142" r="8" fill="var(--sky)" stroke="var(--navy)" stroke-width="2" />
+              <circle cx="278" cy="142" r="8" fill="var(--sky)" stroke="var(--navy)" stroke-width="2" />
+            </svg>
+          </div>
+
+          <div class="skill-details">
+            <h3>Cloud &amp; AWS with AI</h3>
+            <div class="tech-badge-row" aria-label="Cloud technologies">
+              <span class="tech-pill">
+                <span class="tech-dot dot-amber"></span>AWS Fundamentals
+              </span>
+              <span class="tech-pill">
+                <span class="tech-dot dot-blue"></span>Amazon EC2
+              </span>
+              <span class="tech-pill">
+                <span class="tech-dot dot-teal"></span>Amazon S3
+              </span>
+              <span class="tech-pill">
+                <span class="tech-dot dot-navy"></span>AWS Lambda
+              </span>
+            </div>
+            <ul class="bolt-list">
+              <li>Completed a two-month AWS with AI Short-Term Internship in collaboration with APSCHE.</li>
+              <li>Practical training exposure to core AWS services including compute (EC2), storage (S3), and serverless functions (Lambda).</li>
+              <li>Understanding cloud fundamentals alongside AI integration concepts for modern applications.</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Skill Block 3: Programming & Web -->
+        <article class="skill-row reveal">
+          <div class="skill-visual" aria-hidden="true">
+            <svg viewBox="0 0 420 320" class="illustration-svg" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="210" cy="160" r="130" fill="var(--illus-halo)" />
+              <!-- Code Window -->
+              <rect x="64" y="64" width="292" height="192" rx="14" fill="var(--navy)" />
+              <rect x="64" y="64" width="292" height="34" rx="14" fill="#0B2D73" />
+              <circle cx="88" cy="81" r="5" fill="#F87171" />
+              <circle cx="105" cy="81" r="5" fill="#FBBF24" />
+              <circle cx="122" cy="81" r="5" fill="#34D399" />
+              <!-- Code Lines -->
+              <rect x="92" y="118" width="52" height="8" rx="4" fill="#60A5FA" />
+              <rect x="152" y="118" width="114" height="8" rx="4" fill="#A6E1FA" />
+              <rect x="112" y="140" width="90" height="8" rx="4" fill="#38BDF8" />
+              <rect x="210" y="140" width="66" height="8" rx="4" fill="#E2E8F0" />
+              <rect x="112" y="162" width="142" height="8" rx="4" fill="#93C5FD" />
+              <rect x="112" y="184" width="76" height="8" rx="4" fill="#FBBF24" />
+              <rect x="196" y="184" width="96" height="8" rx="4" fill="#34D399" />
+              <rect x="92" y="206" width="44" height="8" rx="4" fill="#60A5FA" />
+              <!-- Terminal Tag -->
+              <rect x="256" y="216" width="118" height="46" rx="12" fill="var(--surface)" stroke="var(--sky-deep)" stroke-width="2" />
+              <text x="315" y="244" text-anchor="middle" fill="var(--navy)" font-size="14" font-weight="700" font-family="Plus Jakarta Sans, sans-serif">&lt;/&gt; Python &amp; JS</text>
+            </svg>
+          </div>
+
+          <div class="skill-details">
+            <h3>Programming, Web &amp; Environments</h3>
+            <div class="tech-badge-row" aria-label="Programming and tool technologies">
+              <span class="tech-pill">
+                <span class="tech-dot dot-blue"></span>Python
+              </span>
+              <span class="tech-pill">
+                <span class="tech-dot dot-coral"></span>HTML5
+              </span>
+              <span class="tech-pill">
+                <span class="tech-dot dot-teal"></span>CSS3
+              </span>
+              <span class="tech-pill">
+                <span class="tech-dot dot-amber"></span>JavaScript
+              </span>
+              <span class="tech-pill">
+                <span class="tech-dot dot-navy"></span>Linux &amp; Kali Linux
+              </span>
+            </div>
+            <ul class="bolt-list">
+              <li>Programming foundations in Python alongside frontend web fundamentals using HTML, CSS, and JavaScript.</li>
+              <li>Comfortable working inside Linux and Kali Linux environments for cybersecurity experimentation and traffic analysis.</li>
+              <li>Combining web architecture awareness with security fundamentals to understand common web application risks.</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Experience & Training Section -->
+    <section id="experience" class="section section-alt">
+      <div class="container">
+        <div class="experience-hero reveal">
+          <div class="experience-hero-text">
+            <span class="eyebrow">Internships &amp; Hands-On Training</span>
+            <h2 class="section-title left">Practical Security &amp; Cloud Experience</h2>
+            <p class="section-subtitle left">
+              Applied learning through structured industry internships in network packet inspection, Linux security experimentation, and AWS cloud with AI.
+            </p>
+          </div>
+          <div class="experience-hero-visual" aria-hidden="true">
+            <svg viewBox="0 0 360 220" class="illustration-svg" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="28" y="26" width="304" height="168" rx="16" fill="var(--surface)" stroke="var(--sky)" stroke-width="2" />
+              <rect x="28" y="26" width="304" height="38" rx="16" fill="var(--navy)" />
+              <text x="52" y="50" fill="#FFFFFF" font-size="12" font-weight="700" font-family="Plus Jakarta Sans, sans-serif">wireshark :: packet-capture.pcapng</text>
+              <!-- Filter bar -->
+              <rect x="46" y="78" width="268" height="24" rx="6" fill="var(--bg)" stroke="var(--sky-deep)" stroke-width="1.5" />
+              <text x="58" y="94" fill="var(--navy)" font-size="11" font-weight="600" font-family="monospace">http &amp;&amp; ip.src == 192.168.1.x</text>
+              <!-- Packet rows -->
+              <rect x="46" y="114" width="268" height="16" rx="4" fill="#DCFCE7" />
+              <rect x="46" y="136" width="268" height="16" rx="4" fill="var(--sky)" opacity="0.55" />
+              <rect x="46" y="158" width="268" height="16" rx="4" fill="#E0E7FF" />
+            </svg>
+          </div>
+        </div>
+
+        <!-- Interactive Accordion / Timeline Cards -->
+        <div class="experience-grid">
+          <article class="exp-card reveal">
+            <div class="exp-card-top">
+              <div>
+                <span class="exp-tag">Internship Experience</span>
+                <h3>Cyber Security Intern</h3>
+                <p class="exp-org">App Gensis</p>
+              </div>
+              <div class="exp-date-badge">May 2026</div>
+            </div>
+            <p class="exp-cert-note">Certificate of completion issued on 03 June 2026 (1-Month Program)</p>
+            <ul class="bolt-list">
+              <li>Completed a one-month Cyber Security internship program; certificate of completion issued on 03 June 2026.</li>
+              <li>Performed packet capture and inspected network traffic using Wireshark.</li>
+              <li>Analysed HTTP communication and investigated traffic using source and destination IP filters.</li>
+              <li>Used Linux and Kali Linux environments for cybersecurity experimentation.</li>
+            </ul>
+          </article>
+
+          <article class="exp-card reveal">
+            <div class="exp-card-top">
+              <div>
+                <span class="exp-tag exp-tag-cloud">Additional Training</span>
+                <h3>AWS with AI — Short-Term Internship</h3>
+                <p class="exp-org">App Genesis Soft Solutions Private Limited</p>
+              </div>
+              <div class="exp-date-badge">May – June 2026</div>
+            </div>
+            <p class="exp-cert-note">11 May 2026 – 24 June 2026 | In collaboration with Andhra Pradesh State Council of Higher Education (APSCHE)</p>
+            <ul class="bolt-list">
+              <li>Completed the two-month short-term internship program in collaboration with Andhra Pradesh State Council of Higher Education.</li>
+              <li>Gained foundational cloud exposure across AWS EC2, Amazon S3, and AWS Lambda through guided training.</li>
+              <li>Explored practical workflows combining AWS cloud fundamentals with AI concepts.</li>
+            </ul>
+          </article>
+        </div>
+
+        <!-- Expandable Practical Focus Drawer (inspired by Reference Accordion, populated with real resume competencies) -->
+        <div class="accordion-wrap reveal">
+          <button
+            type="button"
+            class="accordion-trigger"
+            id="lab-accordion-btn"
+            aria-expanded="false"
+            aria-controls="lab-accordion-panel"
+          >
+            <span>Hands-On Lab &amp; Technical Focus Areas</span>
+            <span class="accordion-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="accordion-panel" id="lab-accordion-panel" hidden>
+            <div class="lab-focus-grid">
+              <div class="lab-focus-card">
+                <h4>Network Traffic Inspection</h4>
+                <p>Capturing live packets in Wireshark, isolating HTTP requests/responses, and filtering anomalies using source and destination IP rules.</p>
+                <div class="lab-tags">
+                  <span>Wireshark</span>
+                  <span>HTTP Analysis</span>
+                  <span>IP Filters</span>
+                </div>
+              </div>
+              <div class="lab-focus-card">
+                <h4>Linux &amp; Kali Experimentation</h4>
+                <p>Operating comfortably inside Linux and Kali Linux environments to practice security fundamentals and network observation.</p>
+                <div class="lab-tags">
+                  <span>Linux</span>
+                  <span>Kali Linux</span>
+                  <span>SecOps Basics</span>
+                </div>
+              </div>
+              <div class="lab-focus-card">
+                <h4>AWS Cloud Foundations</h4>
+                <p>Training exposure to provisioning and understanding core AWS services including EC2 compute, S3 storage, and Lambda serverless execution.</p>
+                <div class="lab-tags">
+                  <span>EC2</span>
+                  <span>S3</span>
+                  <span>Lambda</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education & Certifications Section -->
+    <section id="education" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 class="section-title">Education &amp; Certifications</h2>
+          <p class="section-subtitle">
+            Academic foundation in Cyber Security paired with verified internship and industry fundamentals certifications.
+          </p>
+        </div>
+
+        <!-- Degree Card (Signature Reference Layout) -->
+        <div class="degree-row reveal">
+          <div class="degree-emblem" aria-hidden="true">
+            <svg viewBox="0 0 120 120" width="110" height="110" fill="none">
+              <circle cx="60" cy="60" r="56" fill="var(--surface)" stroke="var(--sky-deep)" stroke-width="3" />
+              <path d="M60 30L96 47L60 64L24 47L60 30Z" fill="var(--navy)" />
+              <path d="M38 55V74C38 80 48 86 60 86C72 86 82 80 82 74V55L60 66L38 55Z" fill="var(--accent-blue)" />
+              <path d="M90 50V76" stroke="var(--navy)" stroke-width="3" stroke-linecap="round" />
+              <circle cx="90" cy="79" r="3.5" fill="var(--navy)" />
+            </svg>
+          </div>
+
+          <article class="degree-card">
+            <div class="degree-card-header">
+              <div>
+                <h3>Swarnandhra College of Engineering and Technology</h3>
+                <p>Bachelor of Technology (B.Tech), Cyber Security</p>
+              </div>
+              <span class="degree-status">Pursuing</span>
+            </div>
+            <div class="degree-card-body">
+              <ul class="bolt-list">
+                <li>Specializing in Cyber Security fundamentals, network security, vulnerability assessment, and web application security.</li>
+                <li>Complementing academic coursework with hands-on Wireshark traffic inspection, Linux/Kali experimentation, and AWS with AI training.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+
+        <!-- Certifications Grid (4 Resume Certifications) -->
+        <h3 class="subsection-title reveal">Certifications</h3>
+        <div class="cert-grid">
+          <article class="cert-card reveal">
+            <div class="cert-band cert-band-sky">
+              <svg viewBox="0 0 48 48" width="40" height="40" fill="none" aria-hidden="true">
+                <path d="M24 6L40 13V24C40 34 33 41 24 44C15 41 8 34 8 24V13L24 6Z" fill="var(--navy)" />
+                <path d="M18 24L22 28L31 19" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <div class="cert-body">
+              <h4>Cyber Security Internship</h4>
+              <p class="cert-issuer">Synthoquest</p>
+              <span class="cert-date">May 2026</span>
+            </div>
+          </article>
+
+          <article class="cert-card reveal">
+            <div class="cert-band cert-band-indigo">
+              <svg viewBox="0 0 48 48" width="40" height="40" fill="none" aria-hidden="true">
+                <path d="M14 34H35C38.5 34 41 31.2 41 27.8C41 24.7 38.7 22.1 35.6 21.7C34.4 16.7 30 13 24.7 13C18.6 13 13.7 17.7 13.5 23.7C10.4 24.2 8 26.8 8 30C8 32.3 9.9 34 14 34Z" fill="var(--navy)" />
+                <path d="M24.5 18L26 22L30 23.5L26 25L24.5 29L23 25L19 23.5L23 22L24.5 18Z" fill="#FFFFFF" />
+              </svg>
+            </div>
+            <div class="cert-body">
+              <h4>AWS with AI Short-Term Internship</h4>
+              <p class="cert-issuer">App Genesis Soft Solutions Pvt. Ltd.</p>
+              <span class="cert-date">May – June 2026</span>
+            </div>
+          </article>
+
+          <article class="cert-card reveal">
+            <div class="cert-band cert-band-slate">
+              <svg viewBox="0 0 48 48" width="40" height="40" fill="none" aria-hidden="true">
+                <rect x="10" y="14" width="28" height="22" rx="4" fill="var(--navy)" />
+                <path d="M18 24H30M24 19V29" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" />
+                <circle cx="24" cy="10" r="3" fill="var(--navy)" />
+              </svg>
+            </div>
+            <div class="cert-body">
+              <h4>Cybersecurity Fundamentals</h4>
+              <p class="cert-issuer">Palo Alto Networks</p>
+              <span class="cert-date">Verified Credential</span>
+            </div>
+          </article>
+
+          <article class="cert-card reveal">
+            <div class="cert-band cert-band-teal">
+              <svg viewBox="0 0 48 48" width="40" height="40" fill="none" aria-hidden="true">
+                <circle cx="14" cy="24" r="5" fill="var(--navy)" />
+                <circle cx="34" cy="14" r="5" fill="var(--navy)" />
+                <circle cx="34" cy="34" r="5" fill="var(--navy)" />
+                <path d="M18 22L30 16M18 26L30 32" stroke="var(--navy)" stroke-width="2.8" stroke-linecap="round" />
+              </svg>
+            </div>
+            <div class="cert-body">
+              <h4>Network Security Fundamentals</h4>
+              <p class="cert-issuer">Palo Alto Networks</p>
+              <span class="cert-date">Verified Credential</span>
+            </div>
+          </article>
+        </div>
+
+        <!-- Professional Strengths & Languages Strip -->
+        <div class="strengths-panel reveal">
+          <div class="strengths-col">
+            <h4>Professional Strengths</h4>
+            <div class="pill-wrap">
+              <span class="soft-pill">Willingness to Learn</span>
+              <span class="soft-pill">Communication</span>
+              <span class="soft-pill">Team Collaboration</span>
+              <span class="soft-pill">Problem Solving</span>
+              <span class="soft-pill">Adaptability</span>
+            </div>
+          </div>
+          <div class="strengths-divider" aria-hidden="true"></div>
+          <div class="languages-col">
+            <h4>Languages</h4>
+            <div class="pill-wrap">
+              <span class="soft-pill">English</span>
+              <span class="soft-pill">Telugu</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section section-alt">
+      <div class="container">
+        <div class="contact-grid reveal">
+          <!-- Signature Dark Rounded Monogram Card (inspired by reference R1 card) -->
+          <div class="contact-monogram-card">
+            <div class="monogram-hex-large" aria-hidden="true">
+              <svg viewBox="0 0 120 132" width="124" height="136" fill="none">
+                <path
+                  d="M60 6L112 36V96L60 126L8 96V36L60 6Z"
+                  stroke="#A6E1FA"
+                  stroke-width="4"
+                  stroke-linejoin="round"
+                />
+              </svg>
+              <span>SK</span>
+            </div>
+            <p class="monogram-caption">Marampudi Sajeev Kiran</p>
+            <span class="monogram-sub">Andhra Pradesh, India</span>
+          </div>
+
+          <div class="contact-details">
+            <h2 class="section-title left">Contact Me</h2>
+            <p class="section-subtitle left">
+              Interested in supporting security assessments, analysing findings, and growing practical skills in security monitoring and remediation. Reach out for internships, entry-level cybersecurity opportunities, or technical collaborations.
+            </p>
+
+            <div class="contact-cards">
+              <div class="info-tile">
+                <span class="info-label">Email</span>
+                <div class="info-value-row">
+                  <a href="mailto:sajeevkiranmarampudi77@gmail.com">sajeevkiranmarampudi77@gmail.com</a>
+                  <button
+                    type="button"
+                    class="copy-btn"
+                    data-copy="sajeevkiranmarampudi77@gmail.com"
+                    aria-label="Copy email address"
+                  >
+                    Copy
+                  </button>
+                </div>
+              </div>
+
+              <div class="info-tile">
+                <span class="info-label">Phone</span>
+                <div class="info-value-row">
+                  <a href="tel:+919573103189">+91 95731 03189</a>
+                  <button
+                    type="button"
+                    class="copy-btn"
+                    data-copy="+91 95731 03189"
+                    aria-label="Copy phone number"
+                  >
+                    Copy
+                  </button>
+                </div>
+              </div>
+
+              <div class="info-tile">
+                <span class="info-label">LinkedIn</span>
+                <div class="info-value-row">
+                  <a href="https://www.linkedin.com/in/sajeev-kiran-635510369" target="_blank" rel="noopener noreferrer">
+                    linkedin.com/in/sajeev-kiran-635510369
+                  </a>
+                </div>
+              </div>
+
+              <div class="info-tile">
+                <span class="info-label">Location &amp; Availability</span>
+                <div class="info-value-row">
+                  <span>Andhra Pradesh, India · Open to Opportunities</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="contact-actions">
+              <a href="mailto:sajeevkiranmarampudi77@gmail.com?subject=Cybersecurity%20Opportunity%20%E2%80%94%20Sajeev%20Kiran" class="btn btn-primary">
+                Send an Email
+              </a>
+              <button type="button" class="btn btn-outline" data-open-resume>
+                View Printable Resume
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Crafted with <span class="heart" aria-label="care">❤️</span> for <strong>Marampudi Sajeev Kiran</strong></p>
+      <p class="footer-note">Cybersecurity Undergraduate · Andhra Pradesh, India</p>
+    </div>
+  </footer>
+
+  <!-- Floating Scroll-to-Top Button -->
+  <button type="button" class="go-up-btn" id="go-up-btn" aria-label="Go to top" title="Go up">
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </button>
+
+  <!-- Copy Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden>Copied to clipboard</div>
+
+  <!-- Interactive Printable Resume Modal -->
+  <dialog class="resume-dialog" id="resume-dialog" aria-labelledby="resume-modal-title">
+    <div class="resume-dialog-bar">
+      <span id="resume-modal-title">Resume Preview — Marampudi Sajeev Kiran</span>
+      <div class="resume-dialog-actions">
+        <button type="button" class="btn btn-primary btn-sm" id="print-resume-btn">Print / Save PDF</button>
+        <button type="button" class="btn btn-outline btn-sm" id="close-resume-btn" aria-label="Close resume preview">Close</button>
+      </div>
+    </div>
+
+    <div class="resume-sheet">
+      <header class="rs-header">
+        <h1>MARAMPUDI SAJEEV KIRAN</h1>
+        <p class="rs-role">CYBERSECURITY UNDERGRADUATE</p>
+        <p class="rs-contact">
+          +91 95731 03189 &nbsp;|&nbsp; sajeevkiranmarampudi77@gmail.com &nbsp;|&nbsp; linkedin.com/in/sajeev-kiran-635510369 &nbsp;|&nbsp; Andhra Pradesh, India
+        </p>
+      </header>
+
+      <section class="rs-section">
+        <h2>PROFESSIONAL PROFILE</h2>
+        <p>
+          Cyber Security undergraduate with internship exposure in cybersecurity and AWS with AI. Foundational knowledge of network security, vulnerability assessment, web application security, and security operations. Hands-on exposure to Wireshark, Linux, and Kali Linux for packet capture and network traffic inspection. Interested in supporting security assessments, analysing findings, and developing practical skills in security monitoring and remediation.
+        </p>
+      </section>
+
+      <section class="rs-section">
+        <h2>CORE SKILLS</h2>
+        <p><strong>Cybersecurity:</strong> Security concepts, threat awareness, network security fundamentals, vulnerability assessment concepts, web application security fundamentals, security monitoring concepts</p>
+        <p><strong>Cloud:</strong> AWS fundamentals; exposure to EC2, S3, and Lambda through training</p>
+        <p><strong>Programming &amp; Web:</strong> Python fundamentals, HTML, CSS, JavaScript</p>
+        <p><strong>Tools &amp; Environments:</strong> Wireshark, Linux, Kali Linux</p>
+      </section>
+
+      <section class="rs-section">
+        <h2>INTERNSHIP EXPERIENCE</h2>
+        <p class="rs-item-title">Cyber Security Intern | App Gensis | May 2026</p>
+        <ul>
+          <li>Completed a one-month Cyber Security internship program; certificate of completion issued on 03 June 2026.</li>
+          <li>Performed packet capture and inspected network traffic using Wireshark.</li>
+          <li>Analysed HTTP communication and investigated traffic using source and destination IP filters.</li>
+          <li>Used Linux and Kali Linux environments for cybersecurity experimentation.</li>
+        </ul>
+      </section>
+
+      <section class="rs-section">
+        <h2>ADDITIONAL TRAINING</h2>
+        <p class="rs-item-title">AWS with AI — Short-Term Internship | App Genesis Soft Solutions Private Limited</p>
+        <p>11 May 2026 – 24 June 2026 | Two-month program in collaboration with Andhra Pradesh State Council of Higher Education.</p>
+        <p>Completed the short-term internship program stated on the certificate of completion.</p>
+      </section>
+
+      <section class="rs-section">
+        <h2>CERTIFICATIONS</h2>
+        <ul>
+          <li>Cyber Security Internship — Synthoquest (May 2026)</li>
+          <li>AWS with AI Short-Term Internship — App Genesis Soft Solutions Private Limited (May–June 2026)</li>
+          <li>Palo Alto Networks Cybersecurity Fundamentals</li>
+          <li>Palo Alto Networks Network Security Fundamentals</li>
+        </ul>
+      </section>
+
+      <section class="rs-section">
+        <h2>EDUCATION</h2>
+        <p class="rs-item-title">Bachelor of Technology (B.Tech), Cyber Security</p>
+        <p>Swarnandhra College of Engineering and Technology | Pursuing</p>
+      </section>
+
+      <section class="rs-section">
+        <h2>PROFESSIONAL STRENGTHS &amp; LANGUAGES</h2>
+        <p><strong>Strengths:</strong> Willingness to Learn, Communication, Team Collaboration, Problem Solving, Adaptability</p>
+        <p><strong>Languages:</strong> English, Telugu</p>
+      </section>
+    </div>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
